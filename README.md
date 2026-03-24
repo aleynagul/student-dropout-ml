@@ -1,4 +1,4 @@
-# 🎓 Öğrenci Terk ve Akademik Başarı Tahmin Modeli
+#  Öğrenci Terk ve Akademik Başarı Tahmin Modeli
 
 Bu proje, öğrencilerin akademik durumlarını (Dropout, Enrolled, Graduate) makine öğrenmesi yöntemleri kullanarak tahmin etmeyi amaçlamaktadır.
 
@@ -9,7 +9,7 @@ Toplam değişken: 36 özellik + 1 hedef değişken
 
 ---
 
-## 📊 Problem Türü
+## Problem Türü
 
 Çok sınıflı sınıflandırma (Multiclass Classification):
 
@@ -19,7 +19,7 @@ Toplam değişken: 36 özellik + 1 hedef değişken
 
 ---
 
-## 🔍 Keşifsel Veri Analizi (EDA)
+## Keşifsel Veri Analizi (EDA)
 
 - Veri setinde eksik değer bulunmamaktadır.
 - Sınıflar kısmen dengesizdir.
@@ -27,7 +27,7 @@ Toplam değişken: 36 özellik + 1 hedef değişken
 
 ---
 
-## 🤖 Kullanılan Modeller
+## Kullanılan Modeller
 
 1. Random Forest (Temel Model)
 2. Ayarlanmış Random Forest (Overfitting azaltılmış)
@@ -36,7 +36,7 @@ Toplam değişken: 36 özellik + 1 hedef değişken
 
 ---
 
-## 📈 Model Performansı
+##  Model Performansı
 
 - En yüksek test doğruluğu ≈ %77
 - 5-fold cross-validation ortalaması ≈ %76.7
@@ -45,7 +45,7 @@ Hiperparametre ayarlamaları ve ölçeklendirme işlemleri sonrasında model per
 
 ---
 
-## 📌 Önemli Bulgular
+##  Önemli Bulgular
 
 - En güçlü tahmin edici değişkenler 1. ve 2. dönem akademik performans göstergeleridir.
 - Admission grade değişkeni istatistiksel olarak anlamlıdır (ANOVA testi, p < 0.001).
@@ -54,7 +54,7 @@ Hiperparametre ayarlamaları ve ölçeklendirme işlemleri sonrasında model per
 
 ---
 
-## 📊 İstatistiksel Analiz
+## İstatistiksel Analiz
 
 Dropout ve Graduate grupları arasında yapılan ANOVA testi sonucu:
 
@@ -65,14 +65,14 @@ Bu sonuç admission grade değişkeninin akademik sonuçlar üzerinde anlamlı e
 
 ---
 
-## 🧠 Sonuç
+##  Sonuç
 
 Çalışma sonuçları, öğrencilerin akademik ilerleme performanslarının, akademik durum tahmininde en belirleyici faktör olduğunu göstermektedir.  
 Makine öğrenmesi modelleri yaklaşık %77 doğruluk oranına ulaşmış, ancak sınıflar arası örtüşme performansı sınırlandırmıştır.
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 - Python
 - Pandas
@@ -82,7 +82,7 @@ Makine öğrenmesi modelleri yaklaşık %77 doğruluk oranına ulaşmış, ancak
 
 ---
 
-## 📂 Proje Yapısı
+##  Proje Yapısı
 
 student-dropout-ml/
 │
